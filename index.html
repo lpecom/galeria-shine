@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Galeria Shine</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Graffiti, capacetes e custom. Entre na galeria 3D do Rafael Shine, artista de São Paulo.">
+<!-- versão de teste: abre para quem tem o link, mas pede aos buscadores para não listar -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ececeb">
+<meta property="og:title" content="Rafael Shine | Galeria 3D">
+<meta property="og:description" content="Entre na galeria e ande entre murais, telas e capacetes pintados à mão.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lpecom.github.io/galeria-shine/">
+<meta property="og:image" content="https://lpecom.github.io/galeria-shine/img/capa.jpg">
+<meta property="og:image:alt" content="Dois tucanos pintados por Rafael Shine na parede branca da galeria 3D.">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- a fonte não segura a página: se o servidor dela travar, o nome e o Contratar já estão na tela -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="css/galeria.css">
+<link rel="modulepreload" href="js/interface.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js">
+<script>try { if (document.createElement('canvas').getContext('webgl2')) document.documentElement.classList.add('tem3d'); } catch {}</script>
+</head>
+<body>
+
+<canvas id="cena" role="img" aria-label="Galeria 3D. O botão Obras abre a lista dos trabalhos."></canvas>
+
+<header class="topo">
+  <button id="inicio" class="marca" type="button" aria-label="Voltar à entrada"><img src="img/logo-shine.webp" width="1024" height="767" alt="Shine"></button>
+  <button id="ver-galeria" class="forte contorno" type="button">Ver em 3D</button>
+  <a id="contratar" class="forte" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Contratar</a>
+</header>
+
+<div class="abertura">
+  <h1>Rafael Shine</h1>
+  <p>Graffiti, capacetes e custom. São Paulo.</p>
+  <p id="sem-3d" class="sem-3d" role="status" hidden>A versão 3D não abriu neste aparelho. As obras estão logo abaixo.</p>
+  <button id="de-novo" class="fio" type="button" onclick="location.reload()" hidden>Tentar o 3D de novo</button>
+</div>
+
+<main id="lista" class="lista">
+<!-- obras:inicio -->
+  <h2>Rua</h2>
+  <article id="lista-onca">
+    <img src="img/real/onca-0.webp" width="2400" height="490" loading="lazy" alt="Muro com a cara de uma onça de olhos azuis, cercada de folhas em turquesa e faixas laranja.">
+    <h3>Onça de olhos azuis</h3>
+    <p>Uma onça gigante toma o muro inteiro de um posto de gasolina, entre folhas que explodem em laranja e turquesa. Na parede está o trecho da cara; o muro completo está nas fotos.</p>
+    <dl><div><dt>Local</dt><dd>São Paulo</dd></div><div><dt>Publicado</dt><dd>julho de 2025</dd></div><div><dt>Técnica</dt><dd>Graffiti: realismo</dd></div><div><dt>Com</dt><dd>@grafitebike e @leonardonado_ (assistência)</dd></div><div><dt>Arte</dt><dd>Rafael Shine</dd></div></dl>
+    <p class="acoes-lista"><a class="forte" data-contato="onca" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Quero um assim</a> <a class="fio" href="https://www.instagram.com/grafitebike/p/DMsgKUPRerO/" target="_blank" rel="noopener">Ver no Instagram</a></p>
+  </article>
+  <article id="lista-coringa">
+    <img src="img/real-coringa-muro.webp" width="2400" height="1600" loading="lazy" alt="Muro com dois retratos do Coringa e as letras SHINE em wildstyle verde, vermelho e amarelo entre eles.">
+    <h3>Why so serious?</h3>
+    <p>Dois rostos do Coringa e, entre eles, o nome SHINE em letras selvagens. Muro inteiro, no Beco do Batman.</p>
+    <dl><div><dt>Local</dt><dd>Beco do Batman, São Paulo</dd></div><div><dt>Publicado</dt><dd>outubro de 2026</dd></div><div><dt>Técnica</dt><dd>Graffiti: retrato realista e wildstyle</dd></div><div><dt>Arte</dt><dd>Rafael Shine</dd></div><div><dt>Foto</dt><dd>@corto.streetart</dd></div></dl>
+    <p class="acoes-lista"><a class="forte" data-contato="coringa" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Quero um assim</a> <a class="fio" href="https://www.instagram.com/corto.streetart/p/De1P71Zjs2M/" target="_blank" rel="noopener">Ver no Instagram</a></p>
+  </article>
+  <article id="lista-tucanos">
+    <img src="img/real/tucanos-0.webp" width="720" height="1280" loading="lazy" alt="Dois tucanos coloridos pousados num galho, pintados com sombra falsa sobre parede branca.">
+    <h3>Dois tucanos</h3>
+    <p>Dois tucanos maiores que uma pessoa pousam na parede branca da loja. A sombra também é pintada, e parece que eles vão sair voando.</p>
+    <dl><div><dt>Local</dt><dd>Loja T-Line RAM, Caraguatatuba, SP</dd></div><div><dt>Publicado</dt><dd>dezembro de 2023</dd></div><div><dt>Técnica</dt><dd>Graffiti: realismo com sombra falsa</dd></div><div><dt>Cliente</dt><dd>@tline.ram</dd></div><div><dt>Arte</dt><dd>Rafael Shine</dd></div></dl>
+    <p class="acoes-lista"><a class="forte" data-contato="tucanos" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Quero um assim</a> <a class="fio" href="https://www.instagram.com/rafaelshine/p/C0fD_pRvGUW/" target="_blank" rel="noopener">Ver no Instagram</a></p>
+  </article>
+  <article id="lista-perfil">
+    <img src="img/real/perfil-0.webp" width="844" height="1500" loading="lazy" alt="Muro azul-claro com o perfil de uma mulher em tons de rosa e, ao lado, as letras SHINE em azul, verde e magenta.">
+    <h3>Perfil em rosa</h3>
+    <p>Muro a quatro mãos: o retrato em rosa e roxo é de @plinio_cristovive; as letras SHINE, em azul, verde e magenta, são de Rafael.</p>
+    <dl><div><dt>Publicado</dt><dd>julho de 2026</dd></div><div><dt>Técnica</dt><dd>Graffiti: retrato realista e wildstyle</dd></div><div><dt>Com</dt><dd>@plinio_cristovive</dd></div><div><dt>Arte</dt><dd>Rafael Shine</dd></div></dl>
+    <p class="acoes-lista"><a class="forte" data-contato="perfil" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Quero um assim</a> <a class="fio" href="https://www.instagram.com/plinio_cristovive/p/DbO4IMMRtfF/" target="_blank" rel="noopener">Ver no Instagram</a></p>
+  </article>
+  <article id="lista-campinas">
+    <img src="img/real/campinas-0.webp" width="1125" height="1500" loading="lazy" alt="Muro cinza com o retrato de uma mulher de boné azul e bandana azul cobrindo o rosto.">
+    <h3>Bandana azul</h3>
+    <p>Retrato feito para o Wall of Fame de Campinas: boné de aba reta, bandana paisley e um olhar que segue quem passa.</p>
+    <dl><div><dt>Local</dt><dd>Campinas, SP</dd></div><div><dt>Publicado</dt><dd>agosto de 2026</dd></div><div><dt>Técnica</dt><dd>Graffiti: retrato realista</dd></div><div><dt>Evento</dt><dd>Campinas Graffiti Wall of Fame</dd></div><div><dt>Arte</dt><dd>Rafael Shine</dd></div></dl>
+    <p class="acoes-lista"><a class="forte" data-contato="campinas" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Quero um assim</a> <a class="fio" href="https://www.instagram.com/rafaelshine/p/DcXJcf0zR_N/" target="_blank" rel="noopener">Ver no Instagram</a></p>
+  </article>
+  <article id="lista-monster">
+    <img src="img/real/monster-0.webp" width="1500" height="1002" loading="lazy" alt="Rafael sentado diante de um painel verde e preto com uma caveira de boné e uma mão segurando um skate.">
+    <h3>Monster na SLS</h3>
+    <p>Cenário pintado para a Monster Energy na etapa brasileira da liga mundial de skate, no Ginásio do Ibirapuera. Na foto, Rafael diante do painel.</p>
+    <dl><div><dt>Local</dt><dd>Ginásio do Ibirapuera, São Paulo</dd></div><div><dt>Publicado</dt><dd>dezembro de 2026</dd></div><div><dt>Técnica</dt><dd>Pintura de cenário</dd></div><div><dt>Cliente</dt><dd>Monster Energy</dd></div><div><dt>Evento</dt><dd>SLS Brasil 2026</dd></div><div><dt>Arte</dt><dd>Rafael Shine</dd></div></dl>
+    <p class="acoes-lista"><a class="forte" data-contato="monster" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Quero um assim</a> <a class="fio" href="https://www.instagram.com/rafaelshine/p/Dg-uKbAzrt7/" target="_blank" rel="noopener">Ver no Instagram</a></p>
+  </article>
+  <article id="lista-orla">
+    <img src="img/real/orla-0.webp" width="1500" height="846" loading="lazy" alt="Mureta com a palavra ORLA em letras verdes que escorrem, com contorno preto.">
+    <h3>Orla Skate Park</h3>
+    <p>O nome da pista em letras que escorrem, na orla de Porto Alegre. A pintura segue pelas rampas, com caveira, tijolos e raios.</p>
+    <dl><div><dt>Local</dt><dd>Orla Skate Park, Porto Alegre</dd></div><div><dt>Publicado</dt><dd>dezembro de 2026</dd></div><div><dt>Técnica</dt><dd>Graffiti: letras e personagens</dd></div><div><dt>Com</dt><dd>@reis79_af</dd></div><div><dt>Arte</dt><dd>Rafael Shine</dd></div></dl>
+    <p class="acoes-lista"><a class="forte" data-contato="orla" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Quero um assim</a> <a class="fio" href="https://www.instagram.com/rafaelshine/p/Dgdu0wbEVpt/" target="_blank" rel="noopener">Ver no Instagram</a></p>
+  </article>
+  <h2>Telas</h2>
+  <article id="lista-capuz">
+    <img src="img/real/capuz-0.webp" width="720" height="1280" loading="lazy" alt="Tela com o rosto de uma mulher de olhos claros, dentro de um capuz de pinceladas em laranja, azul e turquesa.">
+    <h3>Capuz em chamas</h3>
+    <p>Um rosto calmo no meio da tempestade: o capuz é feito só de pinceladas largas em laranja, azul e turquesa.</p>
+    <dl><div><dt>Publicado</dt><dd>julho de 2024</dd></div><div><dt>Técnica</dt><dd>Pintura sobre tela</dd></div><div><dt>Arte</dt><dd>Rafael Shine</dd></div></dl>
+    <p class="acoes-lista"><a class="forte" data-contato="capuz" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Quero um assim</a> <a class="fio" href="https://www.instagram.com/rafaelshine/p/C9nBJO3ODUO/" target="_blank" rel="noopener">Ver no Instagram</a></p>
+  </article>
+  <article id="lista-mexicana">
+    <img src="img/real/mexicana-0.webp" width="720" height="1280" loading="lazy" alt="Tela com um rosto pintado de caveira mexicana, com flores laranja e turquesa em volta dos olhos.">
+    <h3>Caveira mexicana</h3>
+    <p>Metade mulher, metade caveira, com flores laranja e turquesa em volta dos olhos.</p>
+    <dl><div><dt>Publicado</dt><dd>julho de 2024</dd></div><div><dt>Técnica</dt><dd>Pintura sobre tela</dd></div><div><dt>Arte</dt><dd>Rafael Shine</dd></div></dl>
+    <p class="acoes-lista"><a class="forte" data-contato="mexicana" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Quero um assim</a> <a class="fio" href="https://www.instagram.com/rafaelshine/p/C9nBJO3ODUO/" target="_blank" rel="noopener">Ver no Instagram</a></p>
+  </article>
+  <article id="lista-spectare">
+    <img src="img/real/spectare-0.webp" width="844" height="1500" loading="lazy" alt="Tapete ornamentado com o rosto de uma mulher pintado em preto e cinza no centro; a trama aparece sobre a pele.">
+    <h3>Spectare</h3>
+    <p>Um rosto pintado sobre um tapete: o desenho da trama atravessa a pele. A obra virou gravura de tiragem limitada pela The Coast Gallery, lançada em 25 de abril de 2026.</p>
+    <dl><div><dt>Publicado</dt><dd>abril de 2026</dd></div><div><dt>Técnica</dt><dd>Pintura sobre tapete</dd></div><div><dt>Dimensões</dt><dd>Gravura: 42 × 59 cm, papel Hahnemühle Photo Rag 308 g/m²</dd></div><div><dt>Arte</dt><dd>Rafael Shine</dd></div></dl>
+    <p class="acoes-lista"><a class="forte" data-contato="spectare" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Quero um assim</a> <a class="fio" href="https://www.instagram.com/rafaelshine/p/DXMaWjZj5x2/" target="_blank" rel="noopener">Ver no Instagram</a></p>
+  </article>
+  <article id="lista-kanji">
+    <img src="img/real/kanji-0.webp" width="720" height="1280" loading="lazy" alt="Tela com o retrato de uma mulher de cabelo preso e brincos de argola; as letras roxas de graffiti cobrem os ombros.">
+    <h3>Retrato com letras</h3>
+    <p>As duas forças dele numa tela só: o retrato realista veste letras de graffiti em 3D.</p>
+    <dl><div><dt>Publicado</dt><dd>julho de 2024</dd></div><div><dt>Técnica</dt><dd>Pintura sobre tela: retrato realista e letras 3D</dd></div><div><dt>Arte</dt><dd>Rafael Shine</dd></div></dl>
+    <p class="acoes-lista"><a class="forte" data-contato="kanji" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Quero um assim</a> <a class="fio" href="https://www.instagram.com/rafaelshine/p/C9nBJO3ODUO/" target="_blank" rel="noopener">Ver no Instagram</a></p>
+  </article>
+  <article id="lista-ghostface">
+    <img src="img/real/ghostface-0.webp" width="1133" height="1500" loading="lazy" alt="Ilustração em fundo preto: o Ghostface pilota uma moto de motocross e segura uma motosserra; embaixo, o logo SHINE pingando vermelho.">
+    <h3>Ghostface</h3>
+    <p>O assassino de Pânico troca a faca pela moto. Ilustração de Halloween para a marca de motocross do artista.</p>
+    <dl><div><dt>Publicado</dt><dd>novembro de 2026</dd></div><div><dt>Técnica</dt><dd>Ilustração</dd></div><div><dt>Cliente</dt><dd>Shine Motocross Industries</dd></div><div><dt>Arte</dt><dd>Rafael Shine</dd></div></dl>
+    <p class="acoes-lista"><a class="forte" data-contato="ghostface" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Quero um assim</a> <a class="fio" href="https://www.instagram.com/shinemotocrossindustries/p/DfMGcLJsiFM/" target="_blank" rel="noopener">Ver no Instagram</a></p>
+  </article>
+  <h2>Capacetes</h2>
+  <article id="lista-jaguar">
+    <img src="img/real/jaguar-0.webp" width="720" height="810" loading="lazy" alt="Capacete de motocross visto por trás, com uma onça realista de boca aberta em preto e branco.">
+    <h3>Onça-pintada</h3>
+    <p>A onça mostra os dentes para quem vem atrás. Peça única, pintada para o piloto Fábio Santos correr o Brasileiro de Motocross.</p>
+    <dl><div><dt>Publicado</dt><dd>março de 2025</dd></div><div><dt>Técnica</dt><dd>Pintura à mão sobre capacete Leatt 9.5 de carbono</dd></div><div><dt>Cliente</dt><dd>Yamaha Racing Brasil e Leatt Brasil</dd></div><div><dt>Arte</dt><dd>Rafael Shine</dd></div></dl>
+    <p class="acoes-lista"><a class="forte" data-contato="jaguar" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Quero um assim</a> <a class="fio" href="https://www.instagram.com/sportechbrazil/p/DH4TMgDRI_z/" target="_blank" rel="noopener">Ver no Instagram</a></p>
+  </article>
+  <article id="lista-arara">
+    <img src="img/real/arara-0.webp" width="1496" height="1119" loading="lazy" alt="Capacete de motocross verde e amarelo com a cabeça de uma arara pintada na lateral e penas azuis na parte de trás.">
+    <h3>Arara</h3>
+    <p>Cada lado é uma arara diferente, com as penas correndo até a nuca. Exemplar único, feito para Bê Tiburcio no Motocross das Nações de 2024.</p>
+    <dl><div><dt>Local</dt><dd>CavePool, São Paulo</dd></div><div><dt>Publicado</dt><dd>outubro de 2024</dd></div><div><dt>Técnica</dt><dd>Pintura à mão sobre capacete Alpinestars S-M10R</dd></div><div><dt>Cliente</dt><dd>Alpinestars Brasil</dd></div><div><dt>Arte</dt><dd>Rafael Shine</dd></div></dl>
+    <p class="acoes-lista"><a class="forte" data-contato="arara" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Quero um assim</a> <a class="fio" href="https://www.instagram.com/alpinestars.br/p/DArK7GdSnfg/" target="_blank" rel="noopener">Ver no Instagram</a></p>
+  </article>
+  <article id="lista-caveira">
+    <img src="img/real/caveira-0.webp" width="1125" height="1500" loading="lazy" alt="Capacete de motocross verde e preto com uma caveira realista cinza pintada na lateral.">
+    <h3>Caveira</h3>
+    <p>Caveira realista em tons de cinza sobre verde metálico. A pintura segue até a nuca, com a marca de 10 anos.</p>
+    <dl><div><dt>Publicado</dt><dd>setembro de 2026</dd></div><div><dt>Técnica</dt><dd>Pintura à mão sobre capacete de motocross</dd></div><div><dt>Cliente</dt><dd>Monster Energy</dd></div><div><dt>Arte</dt><dd>Rafael Shine</dd></div></dl>
+    <p class="acoes-lista"><a class="forte" data-contato="caveira" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Quero um assim</a> <a class="fio" href="https://www.instagram.com/rafaelshine/p/Ddc7IT2jUGR/" target="_blank" rel="noopener">Ver no Instagram</a></p>
+  </article>
+  <article id="lista-olho">
+    <img src="img/real/olho-0.webp" width="1125" height="1500" loading="lazy" alt="Capacete preto e turquesa com uma garra segurando um globo ocular verde.">
+    <h3>Olho na mão</h3>
+    <p>Uma garra segura um olho arrancado, sobre turquesa com respingos.</p>
+    <dl><div><dt>Publicado</dt><dd>setembro de 2026</dd></div><div><dt>Técnica</dt><dd>Pintura à mão sobre capacete de motocross</dd></div><div><dt>Cliente</dt><dd>Monster Energy</dd></div><div><dt>Arte</dt><dd>Rafael Shine</dd></div></dl>
+    <p class="acoes-lista"><a class="forte" data-contato="olho" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Quero um assim</a> <a class="fio" href="https://www.instagram.com/rafaelshine/p/DdX1JDEjrGm/" target="_blank" rel="noopener">Ver no Instagram</a></p>
+  </article>
+  <article id="lista-catrina">
+    <img src="img/real/catrina-0.webp" width="1500" height="1500" loading="lazy" alt="Capacete preto com o retrato de uma catrina, metade rosto de mulher, metade caveira.">
+    <h3>Catrina</h3>
+    <p>Metade rosto, metade caveira: a catrina mexicana em preto e branco sobre preto fosco.</p>
+    <dl><div><dt>Publicado</dt><dd>setembro de 2026</dd></div><div><dt>Técnica</dt><dd>Pintura à mão sobre capacete de motocross</dd></div><div><dt>Cliente</dt><dd>Monster Energy</dd></div><div><dt>Arte</dt><dd>Rafael Shine</dd></div></dl>
+    <p class="acoes-lista"><a class="forte" data-contato="catrina" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Quero um assim</a> <a class="fio" href="https://www.instagram.com/rafaelshine/p/Dd1W6fElDqI/" target="_blank" rel="noopener">Ver no Instagram</a></p>
+  </article>
+  <article id="lista-capacete">
+    <img src="img/real-capacete-zumbi.webp" width="1660" height="1330" loading="lazy" alt="Capacete preto de motocross com uma caveira verde de cabelo roxo e boné, pintada na lateral.">
+    <h3>Zumbi</h3>
+    <p>Zumbi verde de cabelo roxo e boné, no traço dos quadrinhos de terror.</p>
+    <dl><div><dt>Publicado</dt><dd>setembro de 2026</dd></div><div><dt>Técnica</dt><dd>Pintura à mão sobre capacete de motocross</dd></div><div><dt>Cliente</dt><dd>Monster Energy</dd></div><div><dt>Arte</dt><dd>Rafael Shine</dd></div></dl>
+    <p class="acoes-lista"><a class="forte" data-contato="capacete" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Quero um assim</a> <a class="fio" href="https://www.instagram.com/rafaelshine/p/DdohTOROevu/" target="_blank" rel="noopener">Ver no Instagram</a></p>
+  </article>
+  <h2>Custom</h2>
+  <article id="lista-pranchas">
+    <img src="img/real/pranchas-0.webp" width="1131" height="1500" loading="lazy" alt="Duas pranchas de surfe em pé, lado a lado, que formam o rosto do Frankenstein em verde sobre vermelho.">
+    <h3>Frankenstein</h3>
+    <p>Duas pranchas, um rosto só: cada uma leva metade do monstro, e ele se completa quando ficam lado a lado.</p>
+    <dl><div><dt>Publicado</dt><dd>outubro de 2026</dd></div><div><dt>Técnica</dt><dd>Pintura à mão sobre pranchas de surfe</dd></div><div><dt>Cliente</dt><dd>@julianouzuelli</dd></div><div><dt>Arte</dt><dd>Rafael Shine</dd></div></dl>
+    <p class="acoes-lista"><a class="forte" data-contato="pranchas" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Quero um assim</a> <a class="fio" href="https://www.instagram.com/julianouzuelli/p/Dd9LGZ2m06c/" target="_blank" rel="noopener">Ver no Instagram</a></p>
+  </article>
+  <article id="lista-pitbull">
+    <img src="img/real/pitbull-0.webp" width="1125" height="1500" loading="lazy" alt="Prancha de surfe com um pitbull cinza e tinta amarela escorrendo.">
+    <h3>Pitbull</h3>
+    <p>Um pitbull rasga a prancha e a tinta escorre até a rabeta.</p>
+    <dl><div><dt>Publicado</dt><dd>outubro de 2026</dd></div><div><dt>Técnica</dt><dd>Pintura à mão sobre prancha de surfe</dd></div><div><dt>Cliente</dt><dd>@julianouzuelli</dd></div><div><dt>Arte</dt><dd>Rafael Shine</dd></div></dl>
+    <p class="acoes-lista"><a class="forte" data-contato="pitbull" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Quero um assim</a> <a class="fio" href="https://www.instagram.com/julianouzuelli/p/Dd9LGZ2m06c/" target="_blank" rel="noopener">Ver no Instagram</a></p>
+  </article>
+  <article id="lista-caixao">
+    <img src="img/real/caixao-0.webp" width="1127" height="1500" loading="lazy" alt="Rafael sorri atrás de um caixão preto de borda verde, pintado com um vampiro em rosa.">
+    <h3>Caixão de Halloween</h3>
+    <p>Um caixão de verdade virou tela: vampiro, skate e tinta rosa, para o Halloween da Monster na CavePool.</p>
+    <dl><div><dt>Local</dt><dd>CavePool, São Paulo</dd></div><div><dt>Publicado</dt><dd>outubro de 2026</dd></div><div><dt>Técnica</dt><dd>Pintura à mão sobre caixão</dd></div><div><dt>Cliente</dt><dd>Monster Energy</dd></div><div><dt>Arte</dt><dd>Rafael Shine</dd></div></dl>
+    <p class="acoes-lista"><a class="forte" data-contato="caixao" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Quero um assim</a> <a class="fio" href="https://www.instagram.com/rafaelshine/p/DfIf4nfTDkq/" target="_blank" rel="noopener">Ver no Instagram</a></p>
+  </article>
+  <h2>Loja</h2>
+  <p>A loja abre em breve.</p>
+  <p class="acoes-lista"><a class="fio" data-loja href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener">Me avise quando abrir</a></p>
+<!-- obras:fim -->
+</main>
+
+<footer id="base" class="base">
+  <div class="agora vidro">
+    <button id="ver-obra" class="diante" type="button" hidden><img id="diante-mini" alt="" width="52" height="52"><span><b id="diante-titulo"></b><small id="diante-linha"></small></span></button>
+    <a id="avisar" class="diante" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener" hidden><span id="avisar-texto"><b>Loja em breve</b><small>Toque para ser avisado</small></span></a>
+    <p id="andando" class="diante"><span><b id="diante-secao">Galeria</b><small id="convite">Abrindo a galeria</small></span></p>
+    <a id="contratar-fim" class="forte" href="https://ig.me/m/rafaelshine" target="_blank" rel="noopener" hidden>Contratar o Rafael</a>
+    <button id="anterior" class="redondo" type="button" aria-label="Obra anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg></button>
+    <span id="diante-conta" class="conta"></span>
+    <button id="proxima" class="redondo" type="button" aria-label="Próxima obra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5L16 12l-6.5 6.5"/></svg></button>
+  </div>
+  <div class="rumo">
+    <nav id="menu" class="menu vidro" aria-label="Seções da galeria"><i id="ponto" aria-hidden="true"></i></nav>
+    <button id="abrir-obras" class="abrir-obras vidro" type="button" aria-expanded="false" aria-controls="painel"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2.4"/><rect x="13" y="3" width="8" height="8" rx="2.4"/><rect x="3" y="13" width="8" height="8" rx="2.4"/><rect x="13" y="13" width="8" height="8" rx="2.4"/></svg>Obras</button>
+  </div>
+</footer>
+
+<div id="fora" class="fora" hidden></div>
+<section id="painel" class="painel vidro" role="dialog" aria-modal="true" aria-labelledby="painel-titulo" tabindex="-1" hidden>
+  <header>
+    <h2 id="painel-titulo">Obras</h2>
+    <button id="painel-fechar" class="redondo" type="button" aria-label="Fechar a lista de obras"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </header>
+  <div id="painel-lista" class="painel-lista"></div>
+</section>
+
+<section id="obra" class="obra" role="dialog" aria-modal="true" hidden aria-labelledby="obra-titulo">
+  <div id="vitrine" class="vitrine" hidden></div>
+  <button id="fechar" class="redondo fechar vidro" type="button" aria-label="Fechar obra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div id="placa" class="placa">
+    <div id="puxador" class="puxador">
+      <h2 id="obra-titulo"></h2>
+      <p id="obra-linha"></p>
+      <button id="obra-mais" class="redondo" type="button" aria-expanded="false" aria-controls="detalhes" aria-label="Detalhes da obra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 14.5L12 8l6.5 6.5"/></svg></button>
+    </div>
+    <div id="detalhes" class="detalhes"><div>
+      <p id="obra-resumo"></p>
+      <dl id="obra-ficha"></dl>
+    </div></div>
+    <div id="obra-fotos" class="tira" role="group" aria-label="Fotos da obra real"></div>
+    <div class="acoes">
+      <a id="obra-contato" class="forte" target="_blank" rel="noopener">Quero um assim</a>
+      <a id="obra-post" class="redondo" target="_blank" rel="noopener" aria-label="Ver a publicação no Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><path d="M16.4 7.6h.01"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section id="fotos" class="fotos" role="dialog" aria-modal="true" hidden aria-label="Fotos reais da obra">
+  <div id="fotos-trilho" class="trilho" tabindex="0"></div>
+  <p id="fotos-dica" class="fotos-dica"></p>
+  <button id="fotos-fechar" class="redondo fechar" type="button" aria-label="Fechar fotos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="fotos-base">
+    <p id="fotos-legenda" class="legenda" aria-live="polite"></p>
+    <div id="fotos-passos" class="fotos-passos">
+      <button id="fotos-antes" class="redondo" type="button" aria-label="Foto anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg></button>
+      <span id="fotos-conta"></span>
+      <button id="fotos-depois" class="redondo" type="button" aria-label="Próxima foto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5L16 12l-6.5 6.5"/></svg></button>
+    </div>
+    <a id="fotos-contato" class="forte" target="_blank" rel="noopener">Quero um assim</a>
+  </div>
+</section>
+
+<p id="aviso" class="aviso" role="status"></p>
+<p id="fala" class="so-voz" role="status"></p>
+
+<script type="module">
+  // A interface não depende do 3D, e a lista e o Contratar desta página não dependem de nenhum dos dois.
+  const raiz = document.documentElement;
+  let ui;
+  // rede de celular oscila: cada parte tem três chances
+  const trazer = async parte => {
+    for (let i = 0; ; i++) {
+      try { return await import(`./js/${parte}.js${i ? '?' + i : ''}`); } catch (erro) {
+        if (i === 2) throw erro;
+        await new Promise(f => setTimeout(f, 500 * (i + 1)));
+      }
+    }
+  };
+  try {
+    ui = await (await trazer('interface')).ligarInterface();
+    if (raiz.classList.contains('tem3d')) {
+      const prazo = new Promise((_, nao) => setTimeout(nao, 20000, new Error('o 3D demorou demais')));
+      await (await Promise.race([trazer('main'), prazo])).iniciar(ui);
+    }
+    else ui.sem3D();
+  } catch (erro) {
+    console.error(erro);
+    if (ui) ui.sem3D();
+    else { raiz.classList.remove('tem3d', 'pronta'); document.getElementById('sem-3d').hidden = document.getElementById('de-novo').hidden = false; }
+  }
+</script>
+</body>
+</html>

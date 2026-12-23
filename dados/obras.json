@@ -1,0 +1,936 @@
+{
+ "obras": [
+  {
+   "id": "onca",
+   "sala": "rua",
+   "tipo": "mural",
+   "titulo": "Onça de olhos azuis",
+   "resumo": "Uma onça gigante toma o muro inteiro de um posto de gasolina, entre folhas que explodem em laranja e turquesa. Na parede está o trecho da cara; o muro completo está nas fotos.",
+   "local": "São Paulo",
+   "publicado": "2025-07-29",
+   "tecnica": "Graffiti: realismo",
+   "com": "@grafitebike e @leonardonado_ (assistência)",
+   "arte": "Rafael Shine",
+   "post": "https://www.instagram.com/grafitebike/p/DMsgKUPRerO/",
+   "imagem": "img/mural-onca.webp",
+   "mini": "img/mini/onca.webp",
+   "descricao": "Muro com a cara de uma onça de olhos azuis, cercada de folhas em turquesa e faixas laranja.",
+   "fotos": [
+    {
+     "imagem": "img/real/onca-0.webp",
+     "mini": "img/mini/onca-foto-0.webp",
+     "legenda": "O muro completo",
+     "largura": 2400,
+     "altura": 490
+    },
+    {
+     "imagem": "img/real/onca-1.webp",
+     "mini": "img/mini/onca-foto-1.webp",
+     "legenda": "Durante a pintura, no posto",
+     "largura": 720,
+     "altura": 1280
+    },
+    {
+     "imagem": "img/real/onca-2.webp",
+     "mini": "img/mini/onca-foto-2.webp",
+     "legenda": "Os olhos, de perto",
+     "largura": 720,
+     "altura": 1280
+    }
+   ]
+  },
+  {
+   "id": "coringa",
+   "sala": "rua",
+   "tipo": "mural",
+   "titulo": "Why so serious?",
+   "resumo": "Dois rostos do Coringa e, entre eles, o nome SHINE em letras selvagens. Muro inteiro, no Beco do Batman.",
+   "local": "Beco do Batman, São Paulo",
+   "publicado": "2026-10-23",
+   "tecnica": "Graffiti: retrato realista e wildstyle",
+   "foto": "@corto.streetart",
+   "arte": "Rafael Shine",
+   "post": "https://www.instagram.com/corto.streetart/p/De1P71Zjs2M/",
+   "imagem": "img/mural-coringa.webp",
+   "mini": "img/mini/coringa.webp",
+   "descricao": "Muro com dois retratos do Coringa e as letras SHINE em wildstyle verde, vermelho e amarelo entre eles.",
+   "fotos": [
+    {
+     "imagem": "img/real-coringa-muro.webp",
+     "mini": "img/mini/coringa-foto-0.webp",
+     "legenda": "O muro inteiro, na rua",
+     "largura": 2400,
+     "altura": 1600
+    },
+    {
+     "imagem": "img/real-coringa-close-a.webp",
+     "mini": "img/mini/coringa-foto-1.webp",
+     "legenda": "Visto da calçada",
+     "largura": 1500,
+     "altura": 2000
+    },
+    {
+     "imagem": "img/real-coringa-close-b.webp",
+     "mini": "img/mini/coringa-foto-2.webp",
+     "legenda": "O segundo rosto, de perto",
+     "largura": 1500,
+     "altura": 2000
+    }
+   ]
+  },
+  {
+   "id": "tucanos",
+   "sala": "rua",
+   "tipo": "mural",
+   "titulo": "Dois tucanos",
+   "resumo": "Dois tucanos maiores que uma pessoa pousam na parede branca da loja. A sombra também é pintada, e parece que eles vão sair voando.",
+   "local": "Loja T-Line RAM, Caraguatatuba, SP",
+   "publicado": "2023-12-05",
+   "tecnica": "Graffiti: realismo com sombra falsa",
+   "cliente": "@tline.ram",
+   "arte": "Rafael Shine",
+   "post": "https://www.instagram.com/rafaelshine/p/C0fD_pRvGUW/",
+   "imagem": "img/mural-tucanos.webp",
+   "mini": "img/mini/tucanos.webp",
+   "descricao": "Dois tucanos coloridos pousados num galho, pintados com sombra falsa sobre parede branca.",
+   "fotos": [
+    {
+     "imagem": "img/real/tucanos-0.webp",
+     "mini": "img/mini/tucanos-foto-0.webp",
+     "legenda": "A parede, na loja",
+     "largura": 720,
+     "altura": 1280
+    },
+    {
+     "imagem": "img/real/tucanos-1.webp",
+     "mini": "img/mini/tucanos-foto-1.webp",
+     "legenda": "O outro lado do galho",
+     "largura": 720,
+     "altura": 1280
+    },
+    {
+     "imagem": "img/real/tucanos-2.webp",
+     "mini": "img/mini/tucanos-foto-2.webp",
+     "legenda": "No andaime, terminando o muro",
+     "largura": 720,
+     "altura": 1280
+    }
+   ]
+  },
+  {
+   "id": "perfil",
+   "sala": "rua",
+   "tipo": "mural",
+   "titulo": "Perfil em rosa",
+   "resumo": "Muro a quatro mãos: o retrato em rosa e roxo é de @plinio_cristovive; as letras SHINE, em azul, verde e magenta, são de Rafael.",
+   "publicado": "2026-07-25",
+   "tecnica": "Graffiti: retrato realista e wildstyle",
+   "com": "@plinio_cristovive",
+   "arte": "Rafael Shine",
+   "post": "https://www.instagram.com/plinio_cristovive/p/DbO4IMMRtfF/",
+   "imagem": "img/mural-perfil.webp",
+   "mini": "img/mini/perfil.webp",
+   "descricao": "Muro azul-claro com o perfil de uma mulher em tons de rosa e, ao lado, as letras SHINE em azul, verde e magenta.",
+   "fotos": [
+    {
+     "imagem": "img/real/perfil-0.webp",
+     "mini": "img/mini/perfil-foto-0.webp",
+     "legenda": "O retrato e o começo das letras",
+     "largura": 844,
+     "altura": 1500
+    },
+    {
+     "imagem": "img/real/perfil-1.webp",
+     "mini": "img/mini/perfil-foto-1.webp",
+     "legenda": "O retrato, de perto",
+     "largura": 844,
+     "altura": 1500
+    },
+    {
+     "imagem": "img/real/perfil-2.webp",
+     "mini": "img/mini/perfil-foto-2.webp",
+     "legenda": "As letras, de perto",
+     "largura": 844,
+     "altura": 1500
+    }
+   ]
+  },
+  {
+   "id": "campinas",
+   "sala": "rua",
+   "tipo": "mural",
+   "titulo": "Bandana azul",
+   "resumo": "Retrato feito para o Wall of Fame de Campinas: boné de aba reta, bandana paisley e um olhar que segue quem passa.",
+   "local": "Campinas, SP",
+   "publicado": "2026-08-22",
+   "tecnica": "Graffiti: retrato realista",
+   "evento": "Campinas Graffiti Wall of Fame",
+   "arte": "Rafael Shine",
+   "post": "https://www.instagram.com/rafaelshine/p/DcXJcf0zR_N/",
+   "imagem": "img/mural-campinas.webp",
+   "mini": "img/mini/campinas.webp",
+   "descricao": "Muro cinza com o retrato de uma mulher de boné azul e bandana azul cobrindo o rosto.",
+   "fotos": [
+    {
+     "imagem": "img/real/campinas-0.webp",
+     "mini": "img/mini/campinas-foto-0.webp",
+     "legenda": "O muro, em Campinas",
+     "largura": 1125,
+     "altura": 1500
+    }
+   ]
+  },
+  {
+   "id": "monster",
+   "sala": "rua",
+   "tipo": "quadro",
+   "titulo": "Monster na SLS",
+   "resumo": "Cenário pintado para a Monster Energy na etapa brasileira da liga mundial de skate, no Ginásio do Ibirapuera. Na foto, Rafael diante do painel.",
+   "local": "Ginásio do Ibirapuera, São Paulo",
+   "publicado": "2026-12-15",
+   "tecnica": "Pintura de cenário",
+   "cliente": "Monster Energy",
+   "evento": "SLS Brasil 2026",
+   "arte": "Rafael Shine",
+   "post": "https://www.instagram.com/rafaelshine/p/Dg-uKbAzrt7/",
+   "imagem": "img/foto-monster.webp",
+   "mini": "img/mini/monster.webp",
+   "descricao": "Rafael sentado diante de um painel verde e preto com uma caveira de boné e uma mão segurando um skate.",
+   "fotos": [
+    {
+     "imagem": "img/real/monster-0.webp",
+     "mini": "img/mini/monster-foto-0.webp",
+     "legenda": "Rafael diante do painel",
+     "largura": 1500,
+     "altura": 1002
+    },
+    {
+     "imagem": "img/real/monster-1.webp",
+     "mini": "img/mini/monster-foto-1.webp",
+     "legenda": "O cenário montado",
+     "largura": 1125,
+     "altura": 1500
+    },
+    {
+     "imagem": "img/real/monster-2.webp",
+     "mini": "img/mini/monster-foto-2.webp",
+     "legenda": "Os shapes expostos no espaço",
+     "largura": 1125,
+     "altura": 1500
+    },
+    {
+     "imagem": "img/real/monster-3.webp",
+     "mini": "img/mini/monster-foto-3.webp",
+     "legenda": "A rampa pintada",
+     "largura": 1125,
+     "altura": 1500
+    }
+   ]
+  },
+  {
+   "id": "orla",
+   "sala": "rua",
+   "tipo": "mural",
+   "titulo": "Orla Skate Park",
+   "resumo": "O nome da pista em letras que escorrem, na orla de Porto Alegre. A pintura segue pelas rampas, com caveira, tijolos e raios.",
+   "local": "Orla Skate Park, Porto Alegre",
+   "publicado": "2026-12-02",
+   "tecnica": "Graffiti: letras e personagens",
+   "com": "@reis79_af",
+   "arte": "Rafael Shine",
+   "post": "https://www.instagram.com/rafaelshine/p/Dgdu0wbEVpt/",
+   "imagem": "img/mural-orla.webp",
+   "mini": "img/mini/orla.webp",
+   "descricao": "Mureta com a palavra ORLA em letras verdes que escorrem, com contorno preto.",
+   "fotos": [
+    {
+     "imagem": "img/real/orla-0.webp",
+     "mini": "img/mini/orla-foto-0.webp",
+     "legenda": "A mureta na orla",
+     "largura": 1500,
+     "altura": 846
+    },
+    {
+     "imagem": "img/real/orla-1.webp",
+     "mini": "img/mini/orla-foto-1.webp",
+     "legenda": "SKATE PARK, a continuação",
+     "largura": 1364,
+     "altura": 769
+    },
+    {
+     "imagem": "img/real/orla-2.webp",
+     "mini": "img/mini/orla-foto-2.webp",
+     "legenda": "A caveira, na borda da pista",
+     "largura": 1073,
+     "altura": 605
+    },
+    {
+     "imagem": "img/real/orla-3.webp",
+     "mini": "img/mini/orla-foto-3.webp",
+     "legenda": "Rafael pintando as letras",
+     "largura": 1080,
+     "altura": 609
+    }
+   ]
+  },
+  {
+   "id": "capuz",
+   "sala": "telas",
+   "tipo": "quadro",
+   "titulo": "Capuz em chamas",
+   "resumo": "Um rosto calmo no meio da tempestade: o capuz é feito só de pinceladas largas em laranja, azul e turquesa.",
+   "publicado": "2024-07-19",
+   "tecnica": "Pintura sobre tela",
+   "arte": "Rafael Shine",
+   "post": "https://www.instagram.com/rafaelshine/p/C9nBJO3ODUO/",
+   "imagem": "img/tela-capuz.webp",
+   "mini": "img/mini/capuz.webp",
+   "descricao": "Tela com o rosto de uma mulher de olhos claros, dentro de um capuz de pinceladas em laranja, azul e turquesa.",
+   "fotos": [
+    {
+     "imagem": "img/real/capuz-0.webp",
+     "mini": "img/mini/capuz-foto-0.webp",
+     "legenda": "A tela na parede, na Cave Social Club",
+     "largura": 720,
+     "altura": 1280
+    }
+   ]
+  },
+  {
+   "id": "mexicana",
+   "sala": "telas",
+   "tipo": "quadro",
+   "titulo": "Caveira mexicana",
+   "resumo": "Metade mulher, metade caveira, com flores laranja e turquesa em volta dos olhos.",
+   "publicado": "2024-07-19",
+   "tecnica": "Pintura sobre tela",
+   "arte": "Rafael Shine",
+   "post": "https://www.instagram.com/rafaelshine/p/C9nBJO3ODUO/",
+   "imagem": "img/tela-mexicana.webp",
+   "mini": "img/mini/mexicana.webp",
+   "descricao": "Tela com um rosto pintado de caveira mexicana, com flores laranja e turquesa em volta dos olhos.",
+   "fotos": [
+    {
+     "imagem": "img/real/mexicana-0.webp",
+     "mini": "img/mini/mexicana-foto-0.webp",
+     "legenda": "A tela, na Cave Social Club",
+     "largura": 720,
+     "altura": 1280
+    }
+   ]
+  },
+  {
+   "id": "spectare",
+   "sala": "telas",
+   "tipo": "quadro",
+   "titulo": "Spectare",
+   "resumo": "Um rosto pintado sobre um tapete: o desenho da trama atravessa a pele. A obra virou gravura de tiragem limitada pela The Coast Gallery, lançada em 25 de abril de 2026.",
+   "publicado": "2026-04-16",
+   "tecnica": "Pintura sobre tapete",
+   "dimensoes": "Gravura: 42 × 59 cm, papel Hahnemühle Photo Rag 308 g/m²",
+   "arte": "Rafael Shine",
+   "post": "https://www.instagram.com/rafaelshine/p/DXMaWjZj5x2/",
+   "imagem": "img/tapete-spectare.webp",
+   "mini": "img/mini/spectare.webp",
+   "descricao": "Tapete ornamentado com o rosto de uma mulher pintado em preto e cinza no centro; a trama aparece sobre a pele.",
+   "fotos": [
+    {
+     "imagem": "img/real/spectare-0.webp",
+     "mini": "img/mini/spectare-foto-0.webp",
+     "legenda": "O tapete aberto no ateliê",
+     "largura": 844,
+     "altura": 1500
+    },
+    {
+     "imagem": "img/real/spectare-1.webp",
+     "mini": "img/mini/spectare-foto-1.webp",
+     "legenda": "Rafael desenrolando a obra",
+     "largura": 844,
+     "altura": 1500
+    }
+   ]
+  },
+  {
+   "id": "kanji",
+   "sala": "telas",
+   "tipo": "quadro",
+   "titulo": "Retrato com letras",
+   "resumo": "As duas forças dele numa tela só: o retrato realista veste letras de graffiti em 3D.",
+   "publicado": "2024-07-19",
+   "tecnica": "Pintura sobre tela: retrato realista e letras 3D",
+   "arte": "Rafael Shine",
+   "post": "https://www.instagram.com/rafaelshine/p/C9nBJO3ODUO/",
+   "imagem": "img/tela-kanji.webp",
+   "mini": "img/mini/kanji.webp",
+   "descricao": "Tela com o retrato de uma mulher de cabelo preso e brincos de argola; as letras roxas de graffiti cobrem os ombros.",
+   "fotos": [
+    {
+     "imagem": "img/real/kanji-0.webp",
+     "mini": "img/mini/kanji-foto-0.webp",
+     "legenda": "A tela na parede, atrás da planta",
+     "largura": 720,
+     "altura": 1280
+    }
+   ]
+  },
+  {
+   "id": "ghostface",
+   "sala": "telas",
+   "tipo": "cartaz",
+   "titulo": "Ghostface",
+   "resumo": "O assassino de Pânico troca a faca pela moto. Ilustração de Halloween para a marca de motocross do artista.",
+   "publicado": "2026-11-01",
+   "tecnica": "Ilustração",
+   "cliente": "Shine Motocross Industries",
+   "arte": "Rafael Shine",
+   "post": "https://www.instagram.com/shinemotocrossindustries/p/DfMGcLJsiFM/",
+   "imagem": "img/arte-ghostface.webp",
+   "mini": "img/mini/ghostface.webp",
+   "descricao": "Ilustração em fundo preto: o Ghostface pilota uma moto de motocross e segura uma motosserra; embaixo, o logo SHINE pingando vermelho.",
+   "fotos": [
+    {
+     "imagem": "img/real/ghostface-0.webp",
+     "mini": "img/mini/ghostface-foto-0.webp",
+     "legenda": "A arte inteira",
+     "largura": 1133,
+     "altura": 1500
+    }
+   ]
+  },
+  {
+   "id": "jaguar",
+   "sala": "capacetes",
+   "tipo": "objeto",
+   "titulo": "Onça-pintada",
+   "resumo": "A onça mostra os dentes para quem vem atrás. Peça única, pintada para o piloto Fábio Santos correr o Brasileiro de Motocross.",
+   "publicado": "2025-03-31",
+   "tecnica": "Pintura à mão sobre capacete Leatt 9.5 de carbono",
+   "cliente": "Yamaha Racing Brasil e Leatt Brasil",
+   "arte": "Rafael Shine",
+   "post": "https://www.instagram.com/sportechbrazil/p/DH4TMgDRI_z/",
+   "imagem": "img/peca-jaguar.webp",
+   "mini": "img/mini/jaguar.webp",
+   "descricao": "Capacete de motocross visto por trás, com uma onça realista de boca aberta em preto e branco.",
+   "fotos": [
+    {
+     "imagem": "img/real/jaguar-0.webp",
+     "mini": "img/mini/jaguar-foto-0.webp",
+     "legenda": "A onça, atrás do capacete",
+     "largura": 720,
+     "altura": 810
+    },
+    {
+     "imagem": "img/real/jaguar-1.webp",
+     "mini": "img/mini/jaguar-foto-1.webp",
+     "legenda": "Lado direito",
+     "largura": 720,
+     "altura": 680
+    },
+    {
+     "imagem": "img/real/jaguar-2.webp",
+     "mini": "img/mini/jaguar-foto-2.webp",
+     "legenda": "Lado esquerdo",
+     "largura": 720,
+     "altura": 700
+    },
+    {
+     "imagem": "img/real/jaguar-3.webp",
+     "mini": "img/mini/jaguar-foto-3.webp",
+     "legenda": "Vista de cima, com o número 38",
+     "largura": 720,
+     "altura": 1280
+    }
+   ],
+   "giro": {
+    "largura": 1300,
+    "altura": 1240,
+    "quadros": [
+     {
+      "imagem": "img/giro/jaguar-0.webp",
+      "angulo": 270,
+      "legenda": "A onça, na parte de trás"
+     },
+     {
+      "imagem": "img/giro/jaguar-1.webp",
+      "angulo": 360,
+      "legenda": "Lado direito"
+     },
+     {
+      "imagem": "img/giro/jaguar-2.webp",
+      "angulo": 450,
+      "legenda": "De frente, visto de cima"
+     },
+     {
+      "imagem": "img/giro/jaguar-3.webp",
+      "angulo": 540,
+      "legenda": "Lado esquerdo"
+     }
+    ],
+    "volta": true
+   }
+  },
+  {
+   "id": "arara",
+   "sala": "capacetes",
+   "tipo": "objeto",
+   "titulo": "Arara",
+   "resumo": "Cada lado é uma arara diferente, com as penas correndo até a nuca. Exemplar único, feito para Bê Tiburcio no Motocross das Nações de 2024.",
+   "publicado": "2024-10-03",
+   "tecnica": "Pintura à mão sobre capacete Alpinestars S-M10R",
+   "cliente": "Alpinestars Brasil",
+   "local": "CavePool, São Paulo",
+   "arte": "Rafael Shine",
+   "post": "https://www.instagram.com/alpinestars.br/p/DArK7GdSnfg/",
+   "imagem": "img/peca-arara.webp",
+   "mini": "img/mini/arara.webp",
+   "descricao": "Capacete de motocross verde e amarelo com a cabeça de uma arara pintada na lateral e penas azuis na parte de trás.",
+   "fotos": [
+    {
+     "imagem": "img/real/arara-0.webp",
+     "mini": "img/mini/arara-foto-0.webp",
+     "legenda": "O lado da arara amarela",
+     "largura": 1496,
+     "altura": 1119
+    },
+    {
+     "imagem": "img/real/arara-1.webp",
+     "mini": "img/mini/arara-foto-1.webp",
+     "legenda": "Rafael com a peça",
+     "largura": 720,
+     "altura": 1280
+    },
+    {
+     "imagem": "img/real/arara-2.webp",
+     "mini": "img/mini/arara-foto-2.webp",
+     "legenda": "De três quartos",
+     "largura": 720,
+     "altura": 1280
+    },
+    {
+     "imagem": "img/real/arara-3.webp",
+     "mini": "img/mini/arara-foto-3.webp",
+     "legenda": "A arara, de perto",
+     "largura": 720,
+     "altura": 1280
+    },
+    {
+     "imagem": "img/real/arara-4.webp",
+     "mini": "img/mini/arara-foto-4.webp",
+     "legenda": "Vista de cima",
+     "largura": 720,
+     "altura": 1280
+    }
+   ],
+   "giro": {
+    "largura": 720,
+    "altura": 932,
+    "quadros": [
+     {
+      "imagem": "img/giro/arara-0.webp",
+      "angulo": 300.1,
+      "legenda": "Girando na mão do artista"
+     },
+     {
+      "imagem": "img/giro/arara-1.webp",
+      "angulo": 342.0,
+      "legenda": "Girando na mão do artista"
+     },
+     {
+      "imagem": "img/giro/arara-2.webp",
+      "angulo": 338.2,
+      "legenda": "Girando na mão do artista"
+     },
+     {
+      "imagem": "img/giro/arara-3.webp",
+      "angulo": 334.4,
+      "legenda": "Girando na mão do artista"
+     },
+     {
+      "imagem": "img/giro/arara-4.webp",
+      "angulo": 330.6,
+      "legenda": "Girando na mão do artista"
+     },
+     {
+      "imagem": "img/giro/arara-5.webp",
+      "angulo": 326.8,
+      "legenda": "Girando na mão do artista"
+     },
+     {
+      "imagem": "img/giro/arara-6.webp",
+      "angulo": 323.0,
+      "legenda": "Girando na mão do artista"
+     },
+     {
+      "imagem": "img/giro/arara-7.webp",
+      "angulo": 319.1,
+      "legenda": "Girando na mão do artista"
+     },
+     {
+      "imagem": "img/giro/arara-8.webp",
+      "angulo": 315.3,
+      "legenda": "Girando na mão do artista"
+     },
+     {
+      "imagem": "img/giro/arara-9.webp",
+      "angulo": 311.5,
+      "legenda": "Girando na mão do artista"
+     },
+     {
+      "imagem": "img/giro/arara-10.webp",
+      "angulo": 307.7,
+      "legenda": "Girando na mão do artista"
+     },
+     {
+      "imagem": "img/giro/arara-11.webp",
+      "angulo": 303.9,
+      "legenda": "Girando na mão do artista"
+     },
+     {
+      "imagem": "img/giro/arara-12.webp",
+      "angulo": 296.3,
+      "legenda": "Girando na mão do artista"
+     },
+     {
+      "imagem": "img/giro/arara-13.webp",
+      "angulo": 292.5,
+      "legenda": "Girando na mão do artista"
+     },
+     {
+      "imagem": "img/giro/arara-14.webp",
+      "angulo": 288.7,
+      "legenda": "Girando na mão do artista"
+     },
+     {
+      "imagem": "img/giro/arara-15.webp",
+      "angulo": 284.9,
+      "legenda": "Girando na mão do artista"
+     },
+     {
+      "imagem": "img/giro/arara-16.webp",
+      "angulo": 281.0,
+      "legenda": "Girando na mão do artista"
+     },
+     {
+      "imagem": "img/giro/arara-17.webp",
+      "angulo": 277.2,
+      "legenda": "Girando na mão do artista"
+     },
+     {
+      "imagem": "img/giro/arara-18.webp",
+      "angulo": 273.4,
+      "legenda": "Girando na mão do artista"
+     },
+     {
+      "imagem": "img/giro/arara-19.webp",
+      "angulo": 269.6,
+      "legenda": "Girando na mão do artista"
+     },
+     {
+      "imagem": "img/giro/arara-20.webp",
+      "angulo": 265.8,
+      "legenda": "Girando na mão do artista"
+     },
+     {
+      "imagem": "img/giro/arara-21.webp",
+      "angulo": 262.0,
+      "legenda": "Girando na mão do artista"
+     }
+    ],
+    "volta": false
+   }
+  },
+  {
+   "id": "caveira",
+   "sala": "capacetes",
+   "tipo": "objeto",
+   "titulo": "Caveira",
+   "resumo": "Caveira realista em tons de cinza sobre verde metálico. A pintura segue até a nuca, com a marca de 10 anos.",
+   "publicado": "2026-09-18",
+   "tecnica": "Pintura à mão sobre capacete de motocross",
+   "cliente": "Monster Energy",
+   "arte": "Rafael Shine",
+   "post": "https://www.instagram.com/rafaelshine/p/Ddc7IT2jUGR/",
+   "imagem": "img/peca-caveira.webp",
+   "mini": "img/mini/caveira.webp",
+   "descricao": "Capacete de motocross verde e preto com uma caveira realista cinza pintada na lateral.",
+   "fotos": [
+    {
+     "imagem": "img/real/caveira-0.webp",
+     "mini": "img/mini/caveira-foto-0.webp",
+     "legenda": "A lateral pintada",
+     "largura": 1125,
+     "altura": 1500
+    },
+    {
+     "imagem": "img/real/caveira-1.webp",
+     "mini": "img/mini/caveira-foto-1.webp",
+     "legenda": "A parte de trás",
+     "largura": 1125,
+     "altura": 1500
+    },
+    {
+     "imagem": "img/real/caveira-2.webp",
+     "mini": "img/mini/caveira-foto-2.webp",
+     "legenda": "Vista de cima",
+     "largura": 1125,
+     "altura": 1500
+    },
+    {
+     "imagem": "img/real/caveira-3.webp",
+     "mini": "img/mini/caveira-foto-3.webp",
+     "legenda": "De perfil",
+     "largura": 1125,
+     "altura": 1500
+    }
+   ],
+   "giro": {
+    "largura": 1500,
+    "altura": 1240,
+    "quadros": [
+     {
+      "imagem": "img/giro/caveira-0.webp",
+      "angulo": 0,
+      "legenda": "De perfil"
+     },
+     {
+      "imagem": "img/giro/caveira-1.webp",
+      "angulo": 28,
+      "legenda": "Lateral"
+     },
+     {
+      "imagem": "img/giro/caveira-2.webp",
+      "angulo": 38,
+      "legenda": "A caveira"
+     },
+     {
+      "imagem": "img/giro/caveira-3.webp",
+      "angulo": 62,
+      "legenda": "Virando para trás"
+     },
+     {
+      "imagem": "img/giro/caveira-4.webp",
+      "angulo": 92,
+      "legenda": "Parte de trás"
+     }
+    ],
+    "volta": false
+   }
+  },
+  {
+   "id": "olho",
+   "sala": "capacetes",
+   "tipo": "objeto",
+   "titulo": "Olho na mão",
+   "resumo": "Uma garra segura um olho arrancado, sobre turquesa com respingos.",
+   "publicado": "2026-09-16",
+   "tecnica": "Pintura à mão sobre capacete de motocross",
+   "cliente": "Monster Energy",
+   "arte": "Rafael Shine",
+   "post": "https://www.instagram.com/rafaelshine/p/DdX1JDEjrGm/",
+   "imagem": "img/peca-olho.webp",
+   "mini": "img/mini/olho.webp",
+   "descricao": "Capacete preto e turquesa com uma garra segurando um globo ocular verde.",
+   "fotos": [
+    {
+     "imagem": "img/real/olho-0.webp",
+     "mini": "img/mini/olho-foto-0.webp",
+     "legenda": "A peça real",
+     "largura": 1125,
+     "altura": 1500
+    },
+    {
+     "imagem": "img/real/olho-1.webp",
+     "mini": "img/mini/olho-foto-1.webp",
+     "legenda": "De três quartos",
+     "largura": 1125,
+     "altura": 1500
+    },
+    {
+     "imagem": "img/real/olho-2.webp",
+     "mini": "img/mini/olho-foto-2.webp",
+     "legenda": "De perfil",
+     "largura": 1125,
+     "altura": 1500
+    }
+   ],
+   "giro": {
+    "largura": 1360,
+    "altura": 1180,
+    "quadros": [
+     {
+      "imagem": "img/giro/olho-0.webp",
+      "angulo": 0,
+      "legenda": "De perfil"
+     },
+     {
+      "imagem": "img/giro/olho-1.webp",
+      "angulo": 16,
+      "legenda": "Lateral"
+     },
+     {
+      "imagem": "img/giro/olho-2.webp",
+      "angulo": 32,
+      "legenda": "De três quartos"
+     }
+    ],
+    "volta": false
+   }
+  },
+  {
+   "id": "catrina",
+   "sala": "capacetes",
+   "tipo": "objeto",
+   "titulo": "Catrina",
+   "resumo": "Metade rosto, metade caveira: a catrina mexicana em preto e branco sobre preto fosco.",
+   "publicado": "2026-09-28",
+   "tecnica": "Pintura à mão sobre capacete de motocross",
+   "cliente": "Monster Energy",
+   "arte": "Rafael Shine",
+   "post": "https://www.instagram.com/rafaelshine/p/Dd1W6fElDqI/",
+   "imagem": "img/peca-catrina.webp",
+   "mini": "img/mini/catrina.webp",
+   "descricao": "Capacete preto com o retrato de uma catrina, metade rosto de mulher, metade caveira.",
+   "fotos": [
+    {
+     "imagem": "img/real/catrina-0.webp",
+     "mini": "img/mini/catrina-foto-0.webp",
+     "legenda": "A peça real",
+     "largura": 1500,
+     "altura": 1500
+    },
+    {
+     "imagem": "img/real/catrina-1.webp",
+     "mini": "img/mini/catrina-foto-1.webp",
+     "legenda": "De perfil",
+     "largura": 1500,
+     "altura": 1500
+    },
+    {
+     "imagem": "img/real/catrina-2.webp",
+     "mini": "img/mini/catrina-foto-2.webp",
+     "legenda": "Mais de perto",
+     "largura": 1500,
+     "altura": 1500
+    }
+   ]
+  },
+  {
+   "id": "capacete",
+   "sala": "capacetes",
+   "tipo": "objeto",
+   "titulo": "Zumbi",
+   "resumo": "Zumbi verde de cabelo roxo e boné, no traço dos quadrinhos de terror.",
+   "publicado": "2026-09-23",
+   "tecnica": "Pintura à mão sobre capacete de motocross",
+   "cliente": "Monster Energy",
+   "arte": "Rafael Shine",
+   "post": "https://www.instagram.com/rafaelshine/p/DdohTOROevu/",
+   "imagem": "img/peca-capacete.webp",
+   "mini": "img/mini/capacete.webp",
+   "descricao": "Capacete preto de motocross com uma caveira verde de cabelo roxo e boné, pintada na lateral.",
+   "fotos": [
+    {
+     "imagem": "img/real-capacete-zumbi.webp",
+     "mini": "img/mini/capacete-foto-0.webp",
+     "legenda": "A peça real, vista de lado",
+     "largura": 1660,
+     "altura": 1330
+    }
+   ]
+  },
+  {
+   "id": "pranchas",
+   "sala": "custom",
+   "tipo": "objeto",
+   "titulo": "Frankenstein",
+   "resumo": "Duas pranchas, um rosto só: cada uma leva metade do monstro, e ele se completa quando ficam lado a lado.",
+   "publicado": "2026-10-01",
+   "tecnica": "Pintura à mão sobre pranchas de surfe",
+   "cliente": "@julianouzuelli",
+   "arte": "Rafael Shine",
+   "post": "https://www.instagram.com/julianouzuelli/p/Dd9LGZ2m06c/",
+   "imagem": "img/peca-pranchas.webp",
+   "mini": "img/mini/pranchas.webp",
+   "descricao": "Duas pranchas de surfe em pé, lado a lado, que formam o rosto do Frankenstein em verde sobre vermelho.",
+   "fotos": [
+    {
+     "imagem": "img/real/pranchas-0.webp",
+     "mini": "img/mini/pranchas-foto-0.webp",
+     "legenda": "As pranchas prontas, com o surfista Juliano Uzuelli",
+     "largura": 1131,
+     "altura": 1500
+    },
+    {
+     "imagem": "img/real/pranchas-1.webp",
+     "mini": "img/mini/pranchas-foto-1.webp",
+     "legenda": "Na pista, logo depois da pintura",
+     "largura": 1125,
+     "altura": 1500
+    },
+    {
+     "imagem": "img/real/pranchas-2.webp",
+     "mini": "img/mini/pranchas-foto-2.webp",
+     "legenda": "As pinceladas de perto",
+     "largura": 1379,
+     "altura": 1500
+    }
+   ]
+  },
+  {
+   "id": "pitbull",
+   "sala": "custom",
+   "tipo": "objeto",
+   "titulo": "Pitbull",
+   "resumo": "Um pitbull rasga a prancha e a tinta escorre até a rabeta.",
+   "publicado": "2026-10-01",
+   "tecnica": "Pintura à mão sobre prancha de surfe",
+   "cliente": "@julianouzuelli",
+   "arte": "Rafael Shine",
+   "post": "https://www.instagram.com/julianouzuelli/p/Dd9LGZ2m06c/",
+   "imagem": "img/peca-pitbull.webp",
+   "mini": "img/mini/pitbull.webp",
+   "descricao": "Prancha de surfe com um pitbull cinza e tinta amarela escorrendo.",
+   "fotos": [
+    {
+     "imagem": "img/real/pitbull-0.webp",
+     "mini": "img/mini/pitbull-foto-0.webp",
+     "legenda": "Rafael pintando o pitbull",
+     "largura": 1125,
+     "altura": 1500
+    },
+    {
+     "imagem": "img/real/pitbull-1.webp",
+     "mini": "img/mini/pitbull-foto-1.webp",
+     "legenda": "A prancha pronta, ao lado das outras",
+     "largura": 1131,
+     "altura": 1500
+    }
+   ]
+  },
+  {
+   "id": "caixao",
+   "sala": "custom",
+   "tipo": "quadro",
+   "titulo": "Caixão de Halloween",
+   "resumo": "Um caixão de verdade virou tela: vampiro, skate e tinta rosa, para o Halloween da Monster na CavePool.",
+   "local": "CavePool, São Paulo",
+   "publicado": "2026-10-30",
+   "tecnica": "Pintura à mão sobre caixão",
+   "cliente": "Monster Energy",
+   "arte": "Rafael Shine",
+   "post": "https://www.instagram.com/rafaelshine/p/DfIf4nfTDkq/",
+   "imagem": "img/foto-caixao.webp",
+   "mini": "img/mini/caixao.webp",
+   "descricao": "Rafael sorri atrás de um caixão preto de borda verde, pintado com um vampiro em rosa.",
+   "fotos": [
+    {
+     "imagem": "img/real/caixao-0.webp",
+     "mini": "img/mini/caixao-foto-0.webp",
+     "legenda": "Rafael com a peça",
+     "largura": 1127,
+     "altura": 1500
+    }
+   ]
+  }
+ ]
+}
