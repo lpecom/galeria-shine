@@ -269,7 +269,7 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.028em; line-height: 1; }
 
 /* ---------- deitado e telas largas ---------- */
 @media (min-width: 640px) {
-  .base { max-width: 780px; grid-template-columns: minmax(0, 1fr) minmax(0, 1.18fr); align-items: center; }
+  .base { max-width: 780px; grid-template-columns: minmax(0, 1fr) minmax(376px, 1.18fr); align-items: center; }
   .agora { height: 58px; border-radius: 29px; padding: 5px; }
   .agora .redondo { height: 48px; width: 44px; }
   .diante, .diante img { height: 48px; }
@@ -307,6 +307,7 @@ h1, h2, h3 { font-weight: 600; letter-spacing: -.028em; line-height: 1; }
   .abertura h1 { font-size: 44px; }
   .abertura p { margin-top: 6px; }
 }
+@media (min-width: 640px) and (max-width: 760px) { .conta { display: none; } }
 /* celular deitado: pouca altura */
 @media (min-width: 640px) and (max-height: 480px) {
   .abertura h1 { font-size: 40px; }
